@@ -1,4 +1,5 @@
 import React from 'react';
+import captions from './captions.json';
 import {
   AbsoluteFill,
   useCurrentFrame,
@@ -19,6 +20,8 @@ type Scene = {
   stat: string;
   accent: string;
 };
+
+type Caption = { start: number; end: number; text: string };
 
 type VideoData = {
   fps: number;
@@ -61,6 +64,9 @@ export const Video: React.FC<{ data: VideoData }> = ({ data }) => {
   );
 
   const accent = scene.accent;
+  const activeCaption = (captions as Caption[]).find(
+    (caption) => frame >= caption.start && frame < caption.end
+  );
 
   return (
     <AbsoluteFill
