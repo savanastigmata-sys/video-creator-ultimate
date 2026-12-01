@@ -4,7 +4,9 @@ import {
   useCurrentFrame,
   useVideoConfig,
   interpolate,
-  spring
+  spring,
+  Audio,
+  staticFile
 } from 'remotion';
 
 type Scene = {
@@ -70,6 +72,8 @@ export const Video: React.FC<{ data: VideoData }> = ({ data }) => {
         overflow: 'hidden'
       }}
     >
+    <Audio src={staticFile("voice.mp3")} />
+
       <AbsoluteFill
         style={{
           background:
