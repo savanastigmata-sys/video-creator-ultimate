@@ -1,6 +1,7 @@
 import React from 'react';
+import captionsData from './captions.json';
 import {
-  AbsoluteFill, Audio, Easing, interpolate, staticFile,
+  AbsoluteFill, Audio, interpolate, staticFile,
   useCurrentFrame, useVideoConfig, spring
 } from 'remotion';
 
@@ -126,7 +127,7 @@ export const Video:React.FC<{data:VideoData}> = ({data}) => {
  const entrance=spring({frame:local,fps,config:{damping:18,stiffness:80}});
  const fadeIn=interpolate(local,[0,18],[0,1],clamp);
  const fadeOut=interpolate(frame,[scene.end-12,scene.end],[1,0],clamp);
- const caption=(require('./captions.json') as Caption[]).find(c=>frame>=c.start&&frame<c.end);
+ const caption=(captionsData as Caption[]).find(c=>frame>=c.start&&frame<c.end);
  const camera=1+interpolate(local,[0,scene.end-scene.start],[0,.045],clamp);
  const captionY=interpolate(local,[0,12],[35,0],{...clamp});
  return <AbsoluteFill style={{backgroundColor:'#9E927C',fontFamily:'Trebuchet MS, Arial, sans-serif',overflow:'hidden'}}>
