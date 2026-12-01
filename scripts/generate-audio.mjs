@@ -60,7 +60,7 @@ if (!Array.isArray(characters) || !Array.isArray(starts) || !Array.isArray(ends)
 let cursor = 0;
 const timedScenes = data.scenes.map((scene, index) => {
   const chars = Array.from(sceneTexts[index]);
-  while (cursor < characters.length && /\\s/.test(characters[cursor])) cursor++;
+  while (cursor < characters.length && characters[cursor].trim() === "") cursor++;
 
   const startIndex = cursor;
   const expected = chars;
