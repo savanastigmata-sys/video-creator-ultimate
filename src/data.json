@@ -1,37 +1,19 @@
 {
   "fps": 30,
-  "durationInFrames": 900,
+  "durationInFrames": 4500,
   "title": "THE QUIET MONEY TRAP",
   "scenes": [
-    {
-      "start": 0,
-      "end": 300,
-      "eyebrow": "PERSONAL FINANCE",
-      "headline": "YOUR MONEY IS LEAKING",
-      "body": "Small daily purchases can silently destroy your savings.",
-      "subtitle": "Pengeluaran kecil setiap hari bisa diam-diam menghabiskan tabunganmu.",
-      "stat": "$5 EVERY DAY",
-      "accent": "#38BDF8"
-    },
-    {
-      "start": 300,
-      "end": 600,
-      "eyebrow": "THE REAL COST",
-      "headline": "IT ADDS UP FAST",
-      "body": "Five dollars a day becomes over eighteen hundred dollars a year.",
-      "subtitle": "Lima dolar sehari bisa menjadi lebih dari seribu delapan ratus dolar setahun.",
-      "stat": "$1,825 / YEAR",
-      "accent": "#A78BFA"
-    },
-    {
-      "start": 600,
-      "end": 900,
-      "eyebrow": "TAKE CONTROL",
-      "headline": "MAKE YOUR MONEY COUNT",
-      "body": "Track your spending. Keep what matters. Invest in your future.",
-      "subtitle": "Catat pengeluaranmu. Pertahankan yang penting. Bangun masa depanmu.",
-      "stat": "START TODAY",
-      "accent": "#34D399"
-    }
+    {"start":0,"end":1,"eyebrow":"A NORMAL MORNING","headline":"IT STARTS SO SMALL","body":"Every morning, you wake up, check your phone, and promise yourself that today will be different. You will spend less, save more, and finally feel in control.","subtitle":"Setiap pagi kamu bangun, membuka ponsel, dan berjanji hari ini akan berbeda. Kamu ingin lebih hemat dan mulai mengendalikan uangmu.","stat":"ONE MORE DAY","accent":"#F1C982","visual":"wake"},
+    {"start":1,"end":2,"eyebrow":"THE FIRST HABIT","headline":"JUST A LITTLE PURCHASE","body":"Then you see a coffee offer, a quick delivery deal, or something that looks too cheap to ignore. It feels harmless because the amount is small.","subtitle":"Lalu muncul promo kopi, makanan pesan antar, atau barang murah. Rasanya tidak masalah karena jumlahnya kecil.","stat":"IT'S ONLY A FEW DOLLARS","accent":"#E7B96D","visual":"phone"},
+    {"start":2,"end":3,"eyebrow":"THE HIDDEN PATTERN","headline":"SMALL DOES NOT MEAN FREE","body":"You tap buy without thinking. A few dollars disappear. Tomorrow, it happens again. And the next day, another tiny payment leaves your account.","subtitle":"Kamu menekan tombol beli tanpa berpikir. Beberapa dolar hilang. Besok terulang lagi, lalu terjadi lagi setiap hari.","stat":"TAP. PAY. REPEAT.","accent":"#E6A66A","visual":"spend"},
+    {"start":3,"end":4,"eyebrow":"THE REALIZATION","headline":"WHERE DID IT GO?","body":"At the end of the week, you open your banking app and wonder why your balance barely moved. You did not buy anything expensive. So what happened?","subtitle":"Di akhir minggu, kamu membuka aplikasi bank dan heran saldo hampir tidak bertambah. Kamu tidak membeli barang mahal. Jadi, ke mana uangmu?","stat":"CHECK THE BALANCE","accent":"#E58E77","visual":"shock"},
+    {"start":4,"end":5,"eyebrow":"THE MONEY LEAK","headline":"YOUR MONEY IS LEAKING","body":"The problem is not one big purchase. It is the quiet stream of little expenses that you barely remember making. Each one looks harmless on its own.","subtitle":"Masalahnya bukan satu pembelian besar. Masalahnya adalah aliran pengeluaran kecil yang bahkan tidak kamu ingat.","stat":"ONE LEAK AT A TIME","accent":"#E7A36E","visual":"leak"},
+    {"start":5,"end":6,"eyebrow":"THE MATH","headline":"FIVE DOLLARS A DAY","body":"Imagine spending five dollars every day on things you do not really need. That is thirty five dollars a week, around one hundred fifty dollars a month.","subtitle":"Bayangkan menghabiskan lima dolar setiap hari untuk hal yang sebenarnya tidak kamu butuhkan. Itu tiga puluh lima dolar seminggu.","stat":"$5 × 30 DAYS","accent":"#E7C47B","visual":"compare"},
+    {"start":6,"end":7,"eyebrow":"THE YEARLY COST","headline":"MORE THAN YOU THINK","body":"Keep that habit for a year and you have spent one thousand eight hundred twenty five dollars. That money could have paid a bill, built a buffer, or funded a goal.","subtitle":"Jika kebiasaan itu berlangsung setahun, uang yang keluar mencapai seribu delapan ratus dua puluh lima dolar. Uang itu bisa dipakai untuk tujuan penting.","stat":"$1,825 EVERY YEAR","accent":"#DDAA73","visual":"surprised"},
+    {"start":7,"end":8,"eyebrow":"NO MORE GUESSING","headline":"MAKE THE INVISIBLE VISIBLE","body":"For seven days, write down every purchase. Every snack, subscription, delivery fee, and impulse buy. Do not judge yourself. Just collect the truth.","subtitle":"Selama tujuh hari, catat setiap pembelian. Camilan, langganan, biaya antar, dan belanja impulsif. Jangan menghakimi diri sendiri. Catat semuanya.","stat":"TRACK FOR 7 DAYS","accent":"#B7C58C","visual":"plan"},
+    {"start":8,"end":9,"eyebrow":"TAKE BACK CONTROL","headline":"GIVE EVERY DOLLAR A JOB","body":"Next, separate needs from wants. Choose a realistic weekly limit for flexible spending, and decide how much you will move into savings before you spend.","subtitle":"Pisahkan kebutuhan dan keinginan. Tentukan batas belanja mingguan yang masuk akal, lalu sisihkan tabungan sebelum mulai berbelanja.","stat":"SAVE FIRST","accent":"#AFC58D","visual":"save"},
+    {"start":9,"end":10,"eyebrow":"MAKE IT AUTOMATIC","headline":"REMOVE THE FRICTION","body":"Cancel subscriptions you no longer use. Turn off tempting shopping notifications. Keep your savings in a separate place so spending it takes an extra decision.","subtitle":"Batalkan langganan yang tidak digunakan. Matikan notifikasi belanja. Simpan uang di tempat terpisah agar tidak mudah terpakai.","stat":"MAKE GOOD CHOICES EASIER","accent":"#9FBE8A","visual":"plan"},
+    {"start":10,"end":11,"eyebrow":"SMALL WINS","headline":"PROGRESS BEATS PERFECTION","body":"You do not need to change your whole life overnight. Start with one leak, one better decision, and one small transfer. Repeat it until it becomes normal.","subtitle":"Kamu tidak harus mengubah seluruh hidup dalam semalam. Mulai dari satu kebocoran, satu keputusan lebih baik, dan satu tabungan kecil.","stat":"ONE BETTER CHOICE","accent":"#B5C995","visual":"relief"},
+    {"start":11,"end":12,"eyebrow":"YOUR NEXT CHAPTER","headline":"MAKE YOUR MONEY COUNT","body":"Your future is built by the choices you repeat when nobody is watching. Look at your spending today, choose what matters, and keep the money for the life you want.","subtitle":"Masa depan dibangun dari keputusan yang terus kamu ulangi. Periksa pengeluaranmu hari ini, pilih yang penting, dan simpan uang untuk hidup yang kamu inginkan.","stat":"START TODAY","accent":"#E6C987","visual":"final"}
   ]
 }
