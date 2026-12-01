@@ -102,8 +102,8 @@ const captions = timedScenes.map((scene) => ({
 
 data.durationInFrames = durationInFrames;
 data.scenes = timedScenes.map(({ captionStart, captionEnd, ...scene }) => scene);
-fs.writeFileSync("src/data.json", JSON.stringify(data, null, 2) + "\\n");
-fs.writeFileSync("src/captions.json", JSON.stringify(captions, null, 2) + "\\n");
+fs.writeFileSync("src/data.json", JSON.stringify(data, null, 2) + "\n");
+fs.writeFileSync("src/captions.json", JSON.stringify(captions, null, 2) + "\n");
 
 console.log(`Voice generated: ${audio.length} bytes`);
 console.log(`Aligned ${captions.length} Indonesian subtitles; video duration: ${(durationInFrames / fps).toFixed(2)} seconds`);
