@@ -1,5 +1,4 @@
-
-name: Video Creator Ultimate Renderer
+name: NYX Remotion Video Renderer
 
 on:
   workflow_dispatch:
@@ -7,7 +6,7 @@ on:
       message:
         description: "Judul video"
         required: true
-        default: "Video Creator Ultimate Test"
+        default: "NYX Video"
 
 permissions:
   contents: read
@@ -15,26 +14,33 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install FFmpeg
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
-      - name: Create test video
-        run: |
-          ffmpeg -y \
-            -f lavfi -i color=c=black:s=1280x720:d=5 \
-            -f lavfi -i anullsrc=r=44100:cl=stereo \
-            -shortest -c:v libx264 -pix_fmt yuv420p \
-            -c:a aac test-video.mp4
+      - name: Install dependencies
+        run: npm install
 
-      - name: Upload MP4
+      - name: Generate ElevenLabs narration
+        run: node scripts/generate-audio.mjs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+
+      - name: Render Remotion video
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts NYXShort out/video.mp4 --codec=h264
+
+      - name: Upload final MP4
         uses: actions/upload-artifact@v4
         with:
-          name: video-creator-test
-          path: test-video.mp4
-          retention-days: 1
+          name: NYX-Final-Video
+          path: out/video.mp4
+          retention-days: 7
