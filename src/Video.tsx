@@ -176,7 +176,7 @@ export const Video: React.FC<{ data: VideoData }> = ({ data }) => {
           backgroundColor: '#172033',
           padding: 30,
           borderRadius: 20,
-          opacity
+          opacity: activeCaption ? opacity : 0
         }}
       >
         {activeCaption?.text ?? ''}
