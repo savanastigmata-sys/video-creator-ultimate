@@ -1,0 +1,40 @@
+
+name: Video Creator Ultimate Renderer
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "Judul video"
+        required: true
+        default: "Video Creator Ultimate Test"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Create test video
+        run: |
+          ffmpeg -y \
+            -f lavfi -i color=c=black:s=1280x720:d=5 \
+            -f lavfi -i anullsrc=r=44100:cl=stereo \
+            -shortest -c:v libx264 -pix_fmt yuv420p \
+            -c:a aac test-video.mp4
+
+      - name: Upload MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-creator-test
+          path: test-video.mp4
+          retention-days: 1
