@@ -67,6 +67,9 @@ export const Video: React.FC<{ data: VideoData }> = ({ data }) => {
   const activeCaption = (captions as Caption[]).find(
     (caption) => frame >= caption.start && frame < caption.end
   );
+  const activeCaption = (captions as Caption[]).find(
+    (caption) => frame >= caption.start && frame < caption.end
+  );
 
   return (
     <AbsoluteFill
@@ -176,7 +179,7 @@ export const Video: React.FC<{ data: VideoData }> = ({ data }) => {
           opacity
         }}
       >
-        {scene.subtitle}
+        {activeCaption?.text ?? ''}
       </div>
 
       <div
