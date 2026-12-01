@@ -14,8 +14,8 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-
     steps:
+
       - name: Checkout repository
         uses: actions/checkout@v4
 
@@ -32,6 +32,9 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+
+      - name: Install Chrome Headless Shell
+        run: npx remotion browser ensure
 
       - name: Render Remotion video
         run: |
