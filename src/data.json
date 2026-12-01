@@ -1,0 +1,37 @@
+{
+  "fps": 30,
+  "durationInFrames": 900,
+  "title": "THE QUIET MONEY TRAP",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 300,
+      "eyebrow": "PERSONAL FINANCE",
+      "headline": "YOUR MONEY IS LEAKING",
+      "body": "Small daily purchases can silently destroy your savings.",
+      "subtitle": "Pengeluaran kecil setiap hari bisa diam-diam menghabiskan tabunganmu.",
+      "stat": "$5 EVERY DAY",
+      "accent": "#38BDF8"
+    },
+    {
+      "start": 300,
+      "end": 600,
+      "eyebrow": "THE REAL COST",
+      "headline": "IT ADDS UP FAST",
+      "body": "Five dollars a day becomes over eighteen hundred dollars a year.",
+      "subtitle": "Lima dolar sehari bisa menjadi lebih dari seribu delapan ratus dolar setahun.",
+      "stat": "$1,825 / YEAR",
+      "accent": "#A78BFA"
+    },
+    {
+      "start": 600,
+      "end": 900,
+      "eyebrow": "TAKE CONTROL",
+      "headline": "MAKE YOUR MONEY COUNT",
+      "body": "Track your spending. Keep what matters. Invest in your future.",
+      "subtitle": "Catat pengeluaranmu. Pertahankan yang penting. Bangun masa depanmu.",
+      "stat": "START TODAY",
+      "accent": "#34D399"
+    }
+  ]
+}
